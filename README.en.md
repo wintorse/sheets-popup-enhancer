@@ -4,9 +4,9 @@ English | [日本語](README.md)
 
 Sheets Popup Enhancer is a browser extension that widens comments and cell edit history in Google Sheets and displays cell edit history as a GitHub-style diff.
 
-![Cell edit history showing a split diff](docs/images/edit-history-en.png)
+![Cell edit history showing a split diff](docs/images/split-diff-en.png)
 
-![Cell edit history showing a unified diff](docs/images/edit-history-unified-en.png)
+![Cell edit history showing a unified diff](docs/images/unified-diff-en.png)
 
 ![A widened comment popup](docs/images/comments-en.png)
 
