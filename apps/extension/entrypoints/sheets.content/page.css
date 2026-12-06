@@ -48,7 +48,7 @@
 }
 [data-spe-popup='history'] .docs-blameview,
 [data-spe-popup='comment'] .docos-anchoreddocoview-internal {
-  padding-bottom: 24px !important;
+  padding-bottom: 10px !important;
 }
 spe-history-diff {
   display: block !important;

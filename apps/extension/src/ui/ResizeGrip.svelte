@@ -47,8 +47,4 @@
     -webkit-user-select: none;
     user-select: none;
   }
-  div:hover {
-    color: var(--spe-primary);
-    background: var(--spe-selected);
-  }
 </style>
