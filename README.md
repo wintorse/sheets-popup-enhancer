@@ -4,13 +4,13 @@
 
 Google スプレッドシートのコメントとセルの編集履歴の幅を広げ、セルの編集履歴をGitHub風に表示するブラウザ拡張機能です。
 
-![編集履歴の変更前後をSplit形式で表示した画面](docs/images/edit-history.png)
+![編集履歴の変更前後をSplit形式で表示した画面](docs/images/split-diff-ja.png)
 
-![編集履歴の変更前後をUnified形式で表示した画面](docs/images/edit-history-unified.png)
+![編集履歴の変更前後をUnified形式で表示した画面](docs/images/unified-diff-ja.png)
 
-![幅を広げたコメントの画面](docs/images/comments.png)
+![幅を広げたコメントの画面](docs/images/comments-ja.png)
 
-![拡張機能の設定画面](docs/images/settings.png)
+![拡張機能の設定画面](docs/images/settings-ja.png)
 
 <a href="https://chromewebstore.google.com/detail/oanlemabfmlfpoecknphldpdmiefnljg">
   <picture>

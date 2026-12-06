@@ -5,7 +5,7 @@
   --spe-surface: #ffffff;
   --spe-background: #f8fafd;
   --spe-sidebar: #f0f4f9;
-  --spe-surface-subtle: #f8f9fa;
+  --spe-surface-subtle: #f8fafd;
   --spe-surface-muted: #f1f3f4;
   --spe-outline: #dadce0;
   --spe-outline-subtle: #e8eaed;
@@ -15,6 +15,10 @@
   --spe-primary: #1a73e8;
   --spe-on-primary: #ffffff;
   --spe-selected: #e8f0fe;
+  --spe-menu-open: #d3e3fd;
+  --spe-menu-open-text: #041e49;
+  --spe-menu-trigger-text: #454746;
+  --spe-menu-trigger-hover: #ededed;
   --spe-selected-text: #1967d2;
   --spe-green: #188038;
   --spe-green-surface: #e6f4ea;
@@ -48,6 +52,10 @@
     --spe-primary: Highlight;
     --spe-on-primary: HighlightText;
     --spe-selected: Highlight;
+    --spe-menu-open: Highlight;
+    --spe-menu-open-text: HighlightText;
+    --spe-menu-trigger-text: ButtonText;
+    --spe-menu-trigger-hover: Canvas;
     --spe-selected-text: HighlightText;
     --spe-green: LinkText;
     --spe-green-surface: Canvas;
