@@ -1,5 +1,8 @@
 {
+  "name": {
+    "message": "Sheets Popup+ | セルの編集履歴の差分表示・コメント幅の変更"
+  },
   "description": {
-    "message": "Google スプレッドシートのコメントとセルの編集履歴の幅を広げ、セルの編集履歴を GitHub 風に表示します。"
+    "message": "Google スプレッドシートのセルの編集履歴を見やすく表示し、コメントの幅を広げます。"
   }
 }

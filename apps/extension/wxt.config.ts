@@ -25,10 +25,10 @@ export default defineConfig({
     ],
   },
   manifest: ({ browser }) => ({
-    name: 'Sheets Popup Enhancer',
+    name: '__MSG_name__',
     default_locale: 'en',
     description: '__MSG_description__',
-    version: '1.3.0',
+    version: '1.4.0',
     permissions: ['storage'],
     icons,
     action: { default_icon: icons },

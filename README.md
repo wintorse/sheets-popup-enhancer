@@ -1,8 +1,8 @@
-# Sheets Popup Enhancer
+# Sheets Popup+
 
 [English](README.en.md) | 日本語
 
-Google スプレッドシートのコメントとセルの編集履歴の幅を広げ、セルの編集履歴をGitHub風に表示するブラウザ拡張機能です。
+Google スプレッドシートのセルの編集履歴を見やすく表示し、コメントの幅を広げます。対応するセルの編集履歴では、変更前後の値を差分で比較できます。
 
 ![編集履歴の変更前後をSplit形式で表示した画面](docs/images/split-diff-ja.png)
 
