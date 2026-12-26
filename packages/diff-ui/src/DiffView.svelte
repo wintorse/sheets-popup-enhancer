@@ -129,9 +129,9 @@
 <svelte:window onresize={positionMenu} onscrollcapture={positionMenu} />
 
 {#snippet value(tokens: Token[])}
-  <span class="value" dir="auto"
-    >{#each tokens as token}<span class:highlight={token.changed}>{token.text}</span>{/each}</span
-  >
+  <span class="value" dir="auto">
+    {#each tokens as token}<span class:highlight={token.changed}>{token.text}</span>{/each}
+  </span>
 {/snippet}
 
 <section class="diff-view" aria-label={labels.cellDiff}>
@@ -164,15 +164,19 @@
           type="button"
           aria-label="Unified"
           aria-pressed={effectiveLayout === 'unified'}
-          onclick={() => setLayout('unified')}>Unified</button
+          onclick={() => setLayout('unified')}
         >
+          Unified
+        </button>
         <button
           type="button"
           aria-label="Split"
           aria-pressed={effectiveLayout === 'split'}
           disabled={singleSidedChange}
-          onclick={() => setLayout('split')}>Split</button
+          onclick={() => setLayout('split')}
         >
+          Split
+        </button>
       </div>
       <div class="copy-actions">
         <button type="button" onclick={() => copy(oldText)}>{labels.copyBefore}</button>
@@ -199,9 +203,9 @@
       >
         <caption class="sr-only">{labels.caption}</caption>
         {#if effectiveLayout === 'split'}
-          <colgroup><col class="number-column" /><col /></colgroup><colgroup
-            ><col class="number-column" /><col /></colgroup
-          >
+          <colgroup><col class="number-column" /><col /></colgroup><colgroup>
+            <col class="number-column" /><col />
+          </colgroup>
           <tbody>
             {#each splitRows as row}
               <tr>
@@ -209,16 +213,18 @@
                   <td
                     class="number {side.key}"
                     class:changed={side.line?.changed}
-                    class:spacer={!side.line}>{side.line?.number ?? ''}</td
+                    class:spacer={!side.line}
                   >
+                    {side.line?.number ?? ''}
+                  </td>
                   <td
                     class="content {side.key}"
                     class:changed={side.line?.changed}
                     class:spacer={!side.line}
                   >
-                    {#if side.line}<span class="marker" aria-hidden="true"
-                        >{side.line.changed ? side.symbol : ' '}</span
-                      >{@render value(side.line.tokens)}{/if}
+                    {#if side.line}<span class="marker" aria-hidden="true">
+                        {side.line.changed ? side.symbol : ' '}
+                      </span>{@render value(side.line.tokens)}{/if}
                   </td>
                 {/each}
               </tr>
@@ -233,15 +239,17 @@
                 class:after={row.kind === 'addition'}
                 class:changed={row.kind !== 'context'}
               >
-                <td class="number">{row.oldNumber ?? ''}</td><td class="number"
-                  >{row.newNumber ?? ''}</td
-                >
-                <td class="content"
-                  ><span class="sr-only">{rowLabel(row.kind)}</span><span
+                <td class="number">{row.oldNumber ?? ''}</td><td class="number">
+                  {row.newNumber ?? ''}
+                </td>
+                <td class="content">
+                  <span class="sr-only">{rowLabel(row.kind)}</span><span
                     class="marker"
-                    aria-hidden="true">{rowMarker(row.kind)}</span
-                  >{@render value(row.tokens)}</td
-                >
+                    aria-hidden="true"
+                  >
+                    {rowMarker(row.kind)}
+                  </span>{@render value(row.tokens)}
+                </td>
               </tr>
             {/each}
           </tbody>
