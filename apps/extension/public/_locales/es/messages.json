@@ -1,5 +1,8 @@
 {
+  "name": {
+    "message": "Sheets Popup+ | Cell Edit History Diff & Wider Comments"
+  },
   "description": {
-    "message": "Amplía los comentarios y el historial de edición de celdas en Google Sheets y muestra el historial al estilo de GitHub."
+    "message": "Muestra con claridad el historial de edición de celdas y ensancha los comentarios en Hojas de cálculo de Google."
   }
 }
