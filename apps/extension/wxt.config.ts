@@ -25,7 +25,7 @@ export default defineConfig({
     ],
   },
   manifest: ({ browser }) => ({
-    name: '__MSG_name__',
+    name: browser === 'firefox' ? 'Sheets Popup+' : '__MSG_name__',
     default_locale: 'en',
     description: '__MSG_description__',
     version: '1.4.0',
