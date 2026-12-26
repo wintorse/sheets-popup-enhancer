@@ -84,14 +84,17 @@
           <span></span><span>A</span><span>B</span><span>C</span>
         </div>
         <div class="sheet-row section-row">
-          <span class="row-number" aria-hidden="true">1</span><span class="section-title" dir="auto"
-            >{t.width}</span
+          <span class="row-number" aria-hidden="true">1</span><span
+            class="section-title"
+            dir="auto"
           >
+            {t.width}
+          </span>
         </div>
         <div class="sheet-row setting-row">
-          <span class="row-number" aria-hidden="true">2</span><label for="comment" dir="auto"
-            >{t.comment}</label
-          >
+          <span class="row-number" aria-hidden="true">2</span><label for="comment" dir="auto">
+            {t.comment}
+          </label>
           <div class="range-cell">
             <input
               id="comment"
@@ -108,9 +111,9 @@
           <span class="value" aria-hidden="true">{commentWidth} <small>px</small></span>
         </div>
         <div class="sheet-row setting-row">
-          <span class="row-number" aria-hidden="true">3</span><label for="history" dir="auto"
-            >{t.history}</label
-          >
+          <span class="row-number" aria-hidden="true">3</span><label for="history" dir="auto">
+            {t.history}
+          </label>
           <div class="range-cell">
             <input
               id="history"
@@ -127,44 +130,50 @@
           <span class="value" aria-hidden="true">{historyWidth} <small>px</small></span>
         </div>
         <div class="sheet-row section-row">
-          <span class="row-number" aria-hidden="true">4</span><span class="section-title" dir="auto"
-            >{t.diff}</span
+          <span class="row-number" aria-hidden="true">4</span><span
+            class="section-title"
+            dir="auto"
           >
+            {t.diff}
+          </span>
         </div>
         <div class="sheet-row setting-row">
-          <span class="row-number" aria-hidden="true">5</span><label for="diff-enabled" dir="auto"
-            >{t.enabled}</label
-          ><label class="checkbox-cell"
-            ><input
+          <span class="row-number" aria-hidden="true">5</span><label for="diff-enabled" dir="auto">
+            {t.enabled}
+          </label><label class="checkbox-cell">
+            <input
               id="diff-enabled"
               type="checkbox"
               bind:checked={diffEnabled}
               onchange={(event) => saveChange({ diffEnabled: event.currentTarget.checked })}
-            /></label
-          ><span aria-hidden="true"></span>
+            />
+          </label><span aria-hidden="true"></span>
         </div>
         <div class="sheet-row setting-row">
-          <span class="row-number" aria-hidden="true">6</span><label for="layout" dir="auto"
-            >{t.initial}</label
-          ><span class="select-cell"
-            ><select
+          <span class="row-number" aria-hidden="true">6</span><label for="layout" dir="auto">
+            {t.initial}
+          </label><span class="select-cell">
+            <select
               id="layout"
               bind:value={layout}
               onchange={(event) => saveChange({ layout: event.currentTarget.value as DiffLayout })}
-              ><option value="split">{t.split}</option><option value="unified">{t.unified}</option
-              ></select
-            ></span
-          ><span aria-hidden="true"></span>
+            >
+              <option value="split">{t.split}</option><option value="unified">{t.unified}</option>
+            </select>
+          </span><span aria-hidden="true"></span>
         </div>
         <div class="sheet-row section-row">
-          <span class="row-number" aria-hidden="true">7</span><span class="section-title" dir="auto"
-            >{t.fontSize}</span
+          <span class="row-number" aria-hidden="true">7</span><span
+            class="section-title"
+            dir="auto"
           >
+            {t.fontSize}
+          </span>
         </div>
         <div class="sheet-row setting-row">
-          <span class="row-number" aria-hidden="true">8</span><label for="font-scale" dir="auto"
-            >{t.scale}</label
-          >
+          <span class="row-number" aria-hidden="true">8</span><label for="font-scale" dir="auto">
+            {t.scale}
+          </label>
           <div class="range-cell">
             <input
               id="font-scale"
@@ -182,35 +191,42 @@
           <span class="value" aria-hidden="true">{fontScale} <small>%</small></span>
         </div>
         <div class="sheet-row section-row">
-          <span class="row-number" aria-hidden="true">9</span><span class="section-title" dir="auto"
-            >{t.rowHighlighterOrder}</span
+          <span class="row-number" aria-hidden="true">9</span><span
+            class="section-title"
+            dir="auto"
           >
+            {t.rowHighlighterOrder}
+          </span>
         </div>
         <div class="sheet-row setting-row">
           <span class="row-number" aria-hidden="true">10</span><label
             for="row-highlighter"
-            dir="auto">{t.rowHighlighterCompatibility}</label
-          ><label class="checkbox-cell"
-            ><input
+            dir="auto"
+          >
+            {t.rowHighlighterCompatibility}
+          </label><label class="checkbox-cell">
+            <input
               id="row-highlighter"
               type="checkbox"
               bind:checked={rowHighlighterCompatibility}
               onchange={(event) =>
                 saveChange({ rowHighlighterCompatibility: event.currentTarget.checked })}
-            /></label
-          ><span aria-hidden="true"></span>
+            />
+          </label><span aria-hidden="true"></span>
         </div>
         <div class="sheet-row setting-row">
-          <span class="row-number" aria-hidden="true">11</span><span class="reset-cell"
-            ><button
+          <span class="row-number" aria-hidden="true">11</span><span class="reset-cell">
+            <button
               type="button"
               class="reset"
               onclick={() => {
                 fill(defaults);
                 void save({ ...defaults });
-              }}>{t.reset}</button
-            ></span
-          >
+              }}
+            >
+              {t.reset}
+            </button>
+          </span>
         </div>
       </div>
     </fieldset>
