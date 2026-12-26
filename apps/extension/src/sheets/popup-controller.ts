@@ -376,7 +376,7 @@ export class PopupController {
       ui?.remove();
       if (isCurrent() && this.canMountValue(element, popup, state, signature))
         this.showNativeValue(element, popup, state);
-      console.warn('[Sheets Popup Enhancer] diff UIを設置できませんでした', error);
+      console.warn('[Sheets Popup+] diff UIを設置できませんでした', error);
     } finally {
       clearTimeout(timeout);
       if (isCurrent()) state.renders.delete(element);
@@ -450,7 +450,7 @@ export class PopupController {
       ui.mount();
       syncGripPosition(element, state);
     } catch (error) {
-      console.warn('[Sheets Popup Enhancer] リサイズUIを設置できませんでした', error);
+      console.warn('[Sheets Popup+] リサイズUIを設置できませんでした', error);
     } finally {
       state.pending = false;
     }

@@ -4,7 +4,7 @@
 
 ## 日本語
 
-最終更新日：2026年11月12日
+最終更新日：2026年12月26日
 
 本ポリシーは、Sheets Popup+（以下「本拡張機能」）によるデータの扱いを説明します。
 
@@ -36,7 +36,7 @@
 
 ## English
 
-Last updated: November 12, 2026
+Last updated: December 26, 2026
 
 This policy explains how Sheets Popup+ (the “extension”) handles data.
 
