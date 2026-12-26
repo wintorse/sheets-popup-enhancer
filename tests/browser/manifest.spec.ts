@@ -13,6 +13,7 @@ test('the target browser manifest contains its required settings', async () => {
   expect(manifest.action.default_popup).toBe('popup.html');
   expect(manifest.content_scripts[0].matches).toContain('https://docs.google.com/spreadsheets/*');
   if (browser === 'firefox') {
+    expect(manifest.name).toBe('Sheets Popup+');
     expect(manifest.minimum_chrome_version).toBeUndefined();
     expect(manifest.browser_specific_settings.gecko).toEqual({
       id: 'sheets-popup-enhancer@wintorse',
@@ -20,6 +21,7 @@ test('the target browser manifest contains its required settings', async () => {
       data_collection_permissions: { required: ['none'] },
     });
   } else {
+    expect(manifest.name).toBe('__MSG_name__');
     expect(manifest.minimum_chrome_version).toBe('120');
     expect(manifest.browser_specific_settings).toBeUndefined();
   }

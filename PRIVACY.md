@@ -6,7 +6,7 @@
 
 最終更新日：2026年11月12日
 
-本ポリシーは、Sheets Popup Enhancer（以下「本拡張機能」）によるデータの扱いを説明します。
+本ポリシーは、Sheets Popup+（以下「本拡張機能」）によるデータの扱いを説明します。
 
 ### スプレッドシートの内容
 
@@ -38,7 +38,7 @@
 
 Last updated: November 12, 2026
 
-This policy explains how Sheets Popup Enhancer (the “extension”) handles data.
+This policy explains how Sheets Popup+ (the “extension”) handles data.
 
 ### Spreadsheet content
 
