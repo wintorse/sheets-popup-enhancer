@@ -107,4 +107,4 @@ Chromeのブラウザテストには端末にインストールされたGoogle C
 
 ## クレジット
 
-拡張機能の名前と設定パネルのUIは、[Sheets Row Highlighter](https://github.com/matsu7089/sheets-row-highlighter) を参考にさせていただきました。
+設定パネルのUIは、[Sheets Row Highlighter](https://github.com/matsu7089/sheets-row-highlighter) を参考にさせていただきました。

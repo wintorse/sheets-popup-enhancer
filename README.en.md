@@ -107,4 +107,4 @@ This project is released under the [MIT License](LICENSE). Licenses for dependen
 
 ## Credits
 
-The extension's name and settings popup UI were inspired by [Sheets Row Highlighter](https://github.com/matsu7089/sheets-row-highlighter).
+The settings panel UI was inspired by [Sheets Row Highlighter](https://github.com/matsu7089/sheets-row-highlighter).
